@@ -2,7 +2,7 @@ Here are the steps to build libFLAME.
 
 1. Run configure script. Example below shows few sample options. Enable/disable other flags as needed
 
-   $ ./configure --enable-lapack2flame --enable-cblas-interfaces --enable-dynamic-build
+   $ ./configure --enable-lapack2flame --enable-cblas-interfaces --enable-dynamic-build --prefix=\<path to install\>
 
 2. Make and install. By default the library will be installed to $HOME/flame
   *  $ make
